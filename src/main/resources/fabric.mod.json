@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_height_6000_patch",
+  "version": "${version}",
+  "name": "PlainCraft Height 6000 Patch",
+  "description": "Experimental Minecraft 1.21.1 coordinate packing patch for Tectonic worlds up to max_y 6000.",
+  "authors": ["Plain Craft"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["local.plaincraft.height6000.Height6000Patch"]
+  },
+  "mixins": ["plaincraft-height-6000.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  },
+  "suggests": {
+    "tectonic": ">=3.0.26"
+  }
+}

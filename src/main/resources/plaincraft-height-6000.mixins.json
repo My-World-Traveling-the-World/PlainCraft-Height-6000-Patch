@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "local.plaincraft.height6000.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BlockPosMixin"
+  ],
+  "client": [
+    "TectonicConfigScreenBuilderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
