@@ -1,0 +1,19 @@
+{
+  "mod_id": "plaincraft_height_6000_patch",
+  "version": "0.1.0",
+  "minecraft": "1.21.1",
+  "fabric_loader_tested": "0.19.3",
+  "tectonic_target": "3.0.26",
+  "max_y_config": 6000,
+  "highest_block_y": 5999,
+  "packed_y_bits": 14,
+  "absolute_min_y": -8176,
+  "absolute_max_y": 8175,
+  "coordinate_layout": "X25/Z25/Y14",
+  "recommended_min_y": -128,
+  "configured_vertical_span": 6128,
+  "sha256": "0490e8f1bc00d1ac2fab5104fb8d7552d0c991ecfc1d65ea4f5f9d90b0296b03",
+  "bytes": 4657,
+  "runtime_test": "Fabric dedicated server started, generated spawn, and stopped cleanly",
+  "warning": "New worlds only; all clients and server must install the patch."
+}
