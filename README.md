@@ -14,6 +14,8 @@
 ![Status](https://img.shields.io/badge/Status-%E5%AE%9E%E9%AA%8C%E6%80%A7-E05D44?style=flat-square)
 ![Environment](https://img.shields.io/badge/Environment-Client_%26_Server-2EA44F?style=flat-square)
 ![License](https://img.shields.io/badge/License-%E6%9C%AA%E5%A3%B0%E6%98%8E-lightgrey?style=flat-square)
+[![GitHub Stars](https://img.shields.io/github/stars/My-World-Traveling-the-World/PlainCraft-Height-6000-Patch?style=flat-square)](https://github.com/My-World-Traveling-the-World/PlainCraft-Height-6000-Patch/stargazers)
+[![GitHub Issues](https://img.shields.io/github/issues/My-World-Traveling-the-World/PlainCraft-Height-6000-Patch?style=flat-square)](https://github.com/My-World-Traveling-the-World/PlainCraft-Height-6000-Patch/issues)
 
 [文档中心](docs/README.md) · [配置与使用指南](docs/guide/configuration.md) · [已知问题与警告](docs/maintenance/known-issues.md)
 
@@ -81,3 +83,12 @@ python verify_build.py build/libs/plaincraft-height-6000-patch-0.1.0.jar
 ## 许可证
 
 遵循 `src/main/resources/fabric.mod.json` 声明：**`未声明`**。
+---
+
+## 🧩 云游四海生态
+
+本项目属于 **[云游四海（PlainCraft）](https://github.com/My-World-Traveling-the-World)** Minecraft 1.21.1 Fabric 开源模组生态：
+
+- 🌏 **[云游四海组织主页](https://github.com/My-World-Traveling-the-World)** — 全生态 44 个公开模组/组件索引与世界生成架构总览
+- 🔌 **[PlainCraft-Worldgen-API](https://github.com/My-World-Traveling-the-World/PlainCraft-Worldgen-API)** — 公共世界生成与负载协同前置契约（`roadweaver_api`）
+- 🌊 **[Streams-Reflowing](https://github.com/My-World-Traveling-the-World/Streams-Reflowing)** → 🏯 **[PlainCraft-Great-Wall](https://github.com/My-World-Traveling-the-World/PlainCraft-Great-Wall)** → 🛤️ **[Roadweaver-Remastered](https://github.com/My-World-Traveling-the-World/Roadweaver-Remastered)** — 主世界严格串行生成核心三部曲
